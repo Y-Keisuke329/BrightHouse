@@ -546,4 +546,48 @@ SP
     /*-------------------------------------------
      Flow
      -------------------------------------------*/
+    #flow {
+        padding-top: 0;
+    }
+
+    #flow .step {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+    }
+
+    #flow .figure {
+        margin-bottom: 80px;
+    }
+
+    /*
+      図形下の黄色い棒線を中央に配置
+      */
+    #flow .figure::before {
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+    }
+
+    /*
+      図形（四角部分）の横幅を、画面幅から80pxマイナスしてサイズを調整
+      ※80pxは任意の数値ですので、図形をもっと小さくして横の余白とりたい場合は、
+      ここの数値を大きくする等して調整が可能です。
+      */
+    #flow .figure li {
+        width: calc(100vw - 80px);
+    }
+
+    /*
+      図形（三角部分）の横幅を設定
+      ※上記同様、図形のサイズにあわせて調整を行う
+      */
+    #flow .figure li::before {
+        border-left: calc(50vw - 40px) solid transparent;
+        border-right: calc(50vw - 40px) solid transparent;
+    }
+
+    #flow .description {
+        margin-left: 50px;
+    }
 }
