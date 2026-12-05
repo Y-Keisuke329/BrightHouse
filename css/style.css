@@ -639,4 +639,37 @@ SP
     #flow .description {
         margin-left: 50px;
     }
+
+    /*-------------------------------------------
+      Contact
+      -------------------------------------------*/
+    #contact {
+        padding-bottom: 60px;
+    }
+
+    #contact .link {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+    }
+
+    #contact .link .item {
+        width: 60%;
+        margin: 20px 0 0 0;
+    }
+
+    #contact .link .item:first-child {
+        margin-top: 0;
+    }
+
+    /*-------------------------------------------
+  フッター
+  -------------------------------------------*/
+    #footer .menu {
+        flex-wrap: wrap;
+    }
+
+    #footer .menu li {
+        margin-bottom: 10px;
+    }
 }
