@@ -383,6 +383,9 @@ SP
     .site-title {
         width: 180px;
         margin-bottom: 0;
+        position: relative;
+        left: 18px;
+        top: 10px;
     }
 
     .sec-title {
