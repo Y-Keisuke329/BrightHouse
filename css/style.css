@@ -413,6 +413,37 @@ Contact
     text-align: center;
 }
 
+/*-------------------------------------------
+トップへ戻るボタン
+-------------------------------------------*/
+/*
+右下に固定で配置
+表示・非表示の切り替えはjQueryで行うため、詳細は「main.js」のコメントを参照
+*/
+#to-top {
+    width: 50px;
+    height: 50px;
+    background-color: #121212;
+    color: solid 1px #fff;
+    border-radius: 50%;
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+}
+
+/*
+中の三角は疑似要素で作成
+*/
+#to-top::after {
+    content: "";
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-bottom: 7px solid #fff;
+    position: relative;
+    left: 17px;
+    bottom: 3px;
+
+}
 
 /*-------------------------------------------
 SP
